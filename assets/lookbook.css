@@ -1,0 +1,182 @@
+.lookbook-woocommerce {
+	--nylb-bg: var(--bg-surface, #121212);
+	--nylb-text: var(--text-main, #fff);
+	--nylb-muted: rgba(255, 255, 255, 0.72);
+	--nylb-border: var(--border-subtle, rgba(255, 255, 255, 0.12));
+	--nylb-accent: var(--accent, currentColor);
+	--nylb-button-bg: rgba(255, 255, 255, 0.06);
+	--nylb-button-text: var(--text-main, #fff);
+	--nylb-card-bg: rgba(10, 10, 10, 0.9);
+	color: var(--nylb-text);
+}
+
+.lookbook-woocommerce__inner {
+	display: grid;
+	grid-template-columns: minmax(18rem, 0.9fr) minmax(0, 1.1fr);
+	gap: 2rem;
+	align-items: center;
+}
+
+.lookbook-woocommerce__title {
+	margin: 0;
+	color: inherit;
+	font-family: var(--font-heading, serif);
+	font-size: clamp(2rem, 5vw, 3.5rem);
+	font-weight: 700;
+	line-height: 1.02;
+}
+
+.lookbook-woocommerce__kicker {
+	margin: 0 0 1rem;
+    color: rgba(255, 255, 255, 0.64);
+    font-size: 0.72rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+}
+
+.lookbook-woocommerce__description {
+	margin-top: 1.25rem;
+	color: var(--nylb-muted);
+}
+
+.lookbook-woocommerce__description > *:first-child {
+	margin-top: 0;
+}
+
+.lookbook-woocommerce__description > *:last-child {
+	margin-bottom: 0;
+}
+
+.lookbook-woocommerce__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 1.75rem;
+	padding: 0.95rem 1.5rem;
+	border: 1px solid var(--nylb-border);
+	background: var(--nylb-button-bg);
+	color: var(--nylb-button-text);
+	font-size: 0.78rem;
+	letter-spacing: 0.18em;
+	text-decoration: none;
+	text-transform: uppercase;
+	transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.lookbook-woocommerce__button:hover,
+.lookbook-woocommerce__button:focus-visible {
+	border-color: var(--nylb-accent);
+	color: var(--nylb-button-text);
+}
+
+.lookbook-woocommerce__media,
+.lookbook-woocommerce__figure {
+	position: relative;
+}
+
+.lookbook-woocommerce__figure {
+	margin: 0;
+	background: var(--nylb-bg);
+	line-height: 0;
+	display: inline-block;
+}
+
+.lookbook-woocommerce__image {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.lookbook-woocommerce__hotspot {
+	position: absolute;
+	top: var(--hotspot-y);
+	left: var(--hotspot-x);
+	transform: translate(-50%, -50%);
+}
+
+.lookbook-woocommerce__hotspot-marker {
+	display: block;
+	width: 1rem;
+	height: 1rem;
+	padding: 0;
+	border: 1px solid var(--nylb-text);
+	border-radius: 999px;
+	background: var(--nylb-bg);
+	box-shadow: 0 0 0 0.35rem rgba(10, 10, 10, 0.18);
+	cursor: pointer;
+}
+
+.lookbook-woocommerce__hotspot-card {
+	position: absolute;
+	bottom: calc(100% + 0.9rem);
+	left: 50%;
+	display: none;
+	flex-direction: column;
+	width: max-content;
+	min-width: 12rem;
+	max-width: 16rem;
+	padding: 1.2rem;
+	border: 1px solid var(--nylb-border);
+	background: var(--nylb-card-bg);
+	color: var(--nylb-text);
+	text-align: left;
+	transform: translateX(-50%);
+	z-index: 100;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.lookbook-woocommerce__hotspot.is-active .lookbook-woocommerce__hotspot-card,
+.lookbook-woocommerce__hotspot:hover .lookbook-woocommerce__hotspot-card,
+.lookbook-woocommerce__hotspot:focus-within .lookbook-woocommerce__hotspot-card {
+	display: flex;
+}
+
+.lookbook-woocommerce__hotspot-label {
+	display: block;
+	font-size: 0.65rem;
+	letter-spacing: 0.15em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.5);
+	margin-bottom: 0.4rem;
+	line-height: 1.2;
+}
+
+.lookbook-woocommerce__hotspot-name {
+	display: block;
+	font-size: 1rem;
+	font-weight: 600;
+	margin-bottom: 0.4rem;
+	line-height: 1.3;
+	color: #fff;
+}
+
+.lookbook-woocommerce__hotspot-price {
+	display: block;
+	margin-bottom: 0.8rem;
+	color: var(--nylb-accent);
+	font-size: 0.95rem;
+	font-weight: 500;
+}
+
+.lookbook-woocommerce__hotspot-link {
+	display: inline-block;
+	font-size: 0.7rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: #fff;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(255,255,255,0.3);
+	padding-bottom: 2px;
+	align-self: flex-start;
+	transition: border-color 0.2s ease;
+}
+
+.lookbook-woocommerce__hotspot-link:hover {
+	border-color: var(--nylb-accent);
+}
+
+@media screen and (max-width: 64em) {
+	.lookbook-woocommerce__inner {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,67 @@
+/**
+ * Admin Lookbook Editor Styles
+ */
+
+.lookbook-admin-editor {
+    position: relative;
+    margin-bottom: 20px;
+    background: #f0f0f1;
+    border: 1px solid #ccd0d4;
+    max-width: 800px;
+}
+
+.lookbook-admin-editor__image-container {
+    position: relative;
+    line-height: 0;
+    cursor: crosshair;
+    user-select: none;
+    display: inline-block;
+}
+
+.lookbook-admin-editor__image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.lookbook-admin-editor__marker {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: #c52020;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    border: 2px solid #fff;
+}
+
+.lookbook-admin-editor__marker--active {
+    background: #6a2c70;
+    z-index: 10;
+    box-shadow: 0 0 0 4px rgba(106, 44, 112, 0.3);
+}
+
+.lookbook-woocommerce-hotspots-table tr.is-active {
+    background-color: #f0f6fb;
+}
+
+.lookbook-woocommerce-hotspots-table tr.is-active td {
+    box-shadow: inset 2px 0 0 #2271b1;
+}
+
+.lookbook-woocommerce-hotspots-table select {
+    max-width: 100%;
+}
+
+.lookbook-admin-editor__placeholder {
+    padding: 40px;
+    text-align: center;
+    color: #646970;
+}
